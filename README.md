@@ -1,6 +1,21 @@
-# Germán Siglo21
+<h1 align="center">Germán Siglo21</h1>
 
-**Prepará tu PC antes de rendir virtualmente.** Probá la cámara, revisá qué aplicaciones siguen abiertas y elegí qué cerrar o pausar desde una configuración sencilla.
+<p align="center"><strong>Prepará tu PC antes de rendir virtualmente. Probá la cámara, revisá qué aplicaciones siguen abiertas y elegí qué cerrar o pausar desde una configuración sencilla.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/GermanBartoli/german-siglo21/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/german-siglo21?label=versión&amp;style=flat-square&amp;color=476382" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-Windows-476382?style=flat-square" alt="Proyecto · Windows" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Prueba%20de%20c%C3%A1mara-476382?style=flat-square" alt="Función · Prueba de cámara" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Modo%20simulaci%C3%B3n-476382?style=flat-square" alt="Función · Modo simulación" />
+</p>
+
+<p align="center">
+  <a href="#descargar-y-empezar">Descargar y empezar</a> ·
+  <a href="#qué-hace-el-inicio-directo-en-orden">Qué hace el inicio directo, en orden</a> ·
+  <a href="#preparación-real-paso-a-paso">Preparación real, paso a paso</a>
+</p>
+
+![Guía visual de Germán Siglo21](docs/readme/portada.svg)
 
 Idea y proyecto de **Germán Bartoli**. Herramienta personal e independiente para Windows, sin afiliación ni certificación de Universidad Siglo 21 o de proveedores de exámenes.
 
