@@ -3,7 +3,7 @@
 <p align="center"><strong>Prepará tu PC antes de rendir virtualmente. Probá la cámara, revisá qué aplicaciones siguen abiertas y elegí qué cerrar o pausar desde una configuración sencilla.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GermanBartoli/german-siglo21/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/german-siglo21?label=versión&amp;style=flat-square&amp;color=476382" alt="Última versión publicada" /></a>
+  <a href="https://github.com/GermanBartoli/german-siglo21/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/german-siglo21?label=versi%C3%B3n&amp;style=flat-square&amp;color=476382" alt="Última versión publicada" /></a>
   <img src="https://img.shields.io/badge/Proyecto-Windows-476382?style=flat-square" alt="Proyecto · Windows" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Prueba%20de%20c%C3%A1mara-476382?style=flat-square" alt="Función · Prueba de cámara" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Modo%20simulaci%C3%B3n-476382?style=flat-square" alt="Función · Modo simulación" />
